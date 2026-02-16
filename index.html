@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Anish Tiwari — Neon Portfolio (BMC / Helix / CMDB)</title>
+  <meta name="description" content="BMC Consultant • CMDB & Discovery SME • BMC Helix, Remedy ARS, DWP, Integrations" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Orbitron:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="progress" aria-hidden="true"><div class="progress__bar" id="progressBar"></div></div>
+  <div class="bg" aria-hidden="true">
+    <canvas id="stars"></canvas>
+    <div class="orb orb1"></div>
+    <div class="orb orb2"></div>
+    <div class="grid"></div>
+    <div class="scanline"></div>
+  </div>
+  <div class="cursor" id="cursorGlow" aria-hidden="true"></div>
+
+  <header class="nav">
+    <div class="nav__inner">
+      <a class="brand" href="#top">
+        <span class="brand__dot"></span>
+        <span class="brand__text">Anish Tiwari</span>
+        <span class="brand__tag">NEON</span>
+      </a>
+      <nav class="nav__links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#signature">Signature Builds</a>
+        <a href="#experience">Experience</a>
+        <a href="#certs">Certs</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="nav__burger" id="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero">
+      <div class="hero__left">
+        <div class="pill">
+          <span class="pulse" aria-hidden="true"></span>
+          <span>12+ yrs • BMC Helix/Remedy • CMDB & Discovery • Integrations</span>
+          <span class="pill__spark" aria-hidden="true">✦</span>
+        </div>
+
+        <h1 class="hero__title">
+          <span class="kicker">BMC / ITSM Specialist</span>
+          <span class="headline">Make your <span class="glow">CMDB</span> the single source of truth.</span>
+          <span class="hero__title2">Helix • Remedy ARS • DWP • Discovery • Spoon (Pentaho)</span>
+        </h1>
+
+        <p class="hero__subtitle">
+          I design and deliver enterprise-grade solutions across Sweden, Germany, and India —
+          CMDB modeling & reconciliation, Discovery optimization, upgrades, and automation with REST/IS/Spoon.
+        </p>
+
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#contact">Hire / Contact</a>
+          <a class="btn btn--ghost" href="#signature">See Signature Builds</a>
+          <a class="btn btn--ghost" href="#experience">Timeline</a>
+        </div>
+
+        <div class="hero__stats">
+          <div class="stat glass neon-border"><div class="stat__num">12+ yrs</div><div class="stat__label">BMC delivery</div></div>
+          <div class="stat glass neon-border"><div class="stat__num">Global</div><div class="stat__label">SE • DE • IN</div></div>
+          <div class="stat glass neon-border"><div class="stat__num">CMDB</div><div class="stat__label">Model • Recon • Discovery</div></div>
+        </div>
+
+        <div class="ticker" aria-label="Key keywords">
+          <div class="ticker__track">
+            <span>Helix</span><span>Remedy ARS</span><span>Smart IT</span><span>DWP</span><span>IS</span><span>Discovery</span><span>CMDB</span><span>Spoon</span><span>REST</span><span>SQL</span>
+            <span>Helix</span><span>Remedy ARS</span><span>Smart IT</span><span>DWP</span><span>IS</span><span>Discovery</span><span>CMDB</span><span>Spoon</span><span>REST</span><span>SQL</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__right">
+        <div class="card profile glass neon-border">
+          <div class="profile__top">
+            <div class="avatar" aria-hidden="true"><span>A</span></div>
+            <div>
+              <h2 class="orbit">Anish Tiwari</h2>
+              <p class="muted">BMC Consultant • CMDB & Discovery SME</p>
+            </div>
+          </div>
+          <div class="profile__chips">
+            <span class="chip">BMC Helix</span><span class="chip">ARS / Mid‑Tier</span><span class="chip">DWP</span>
+            <span class="chip">Smart IT</span><span class="chip">Discovery</span><span class="chip">Spoon (Pentaho)</span>
+          </div>
+          <div class="profile__quick">
+            <div class="quick-row"><span class="k">Location</span><span class="v">Pune, India</span></div>
+            <div class="quick-row"><span class="k">Email</span><span class="v"><a href="mailto:anishtiwari374@gmail.com">anishtiwari374@gmail.com</a></span></div>
+            <div class="quick-row"><span class="k">Phone</span><span class="v"><a href="tel:+917654081256">+91 7654081256</a></span></div>
+          </div>
+          <div class="profile__footer">
+            <a class="mini" href="#skills">Skills</a><span class="dot">•</span>
+            <a class="mini" href="#certs">Certs</a><span class="dot">•</span>
+            <button class="mini mini-btn" id="copyEmail" type="button">Copy Email</button>
+          </div>
+        </div>
+
+        <div class="mini-cards">
+          <div class="mini-card glass neon-border"><div class="mini-card__icon">⚡</div><div><div class="mini-card__title">Automation</div><div class="mini-card__desc muted">Spoon/REST + IS workflows</div></div></div>
+          <div class="mini-card glass neon-border"><div class="mini-card__icon">🧠</div><div><div class="mini-card__title">CMDB Quality</div><div class="mini-card__desc muted">Normalization & reconciliation</div></div></div>
+          <div class="mini-card glass neon-border"><div class="mini-card__icon">🛰️</div><div><div class="mini-card__title">Discovery</div><div class="mini-card__desc muted">TPL modeling & relationships</div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="section__head">
+        <h2 class="orbit">About</h2>
+        <p class="muted">End‑to‑end delivery — requirement analysis, feasibility, design, development, testing, documentation, and production implementation.</p>
+      </div>
+      <div class="grid-2">
+        <div class="glass pad neon-border"><h3>What I do</h3>
+          <ul class="bullets">
+            <li>CMDB modeling (classes/attributes), normalization & reconciliation tuning.</li>
+            <li>Helix/Remedy upgrades (Linux/Windows) with deep troubleshooting & customization alignment.</li>
+            <li>Integrations and automation with Spoon (Pentaho) REST jobs and IS workflows.</li>
+            <li>Digital Workplace (DWP) service and catalog creation for standardized user experience.</li>
+          </ul>
+        </div>
+        <div class="glass pad neon-border"><h3>How I create impact</h3>
+          <p class="muted">I collaborate with process owners, managers, and infrastructure teams to refine Discovery patterns, improve classification, and enhance CI relationships—building a reliable CMDB model.</p>
+          <div class="callout"><div class="callout__badge">Focus</div><div class="callout__text">Compliance-ready CMDB: vulnerability mapping, service modeling, and business service dependencies.</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="section__head"><h2 class="orbit">Skills</h2><p class="muted">Tooling and capabilities used across global enterprise environments.</p></div>
+      <div class="skills">
+        <div class="skill-card glass neon-border"><h3>BMC / ITSM</h3><div class="badges">
+          <span class="badge">BMC Helix</span><span class="badge">Remedy ARS</span><span class="badge">Mid‑Tier</span><span class="badge">Smart IT</span>
+          <span class="badge">DWP</span><span class="badge">IS</span><span class="badge">Dashboards</span><span class="badge">SRM / AIF</span>
+        </div></div>
+        <div class="skill-card glass neon-border"><h3>CMDB & Discovery</h3><div class="badges">
+          <span class="badge">Datasets</span><span class="badge">Normalization</span><span class="badge">Reconciliation</span><span class="badge">Discovery</span>
+          <span class="badge">TPL Modeling</span><span class="badge">CI Relationships</span><span class="badge">Data Quality</span>
+        </div></div>
+        <div class="skill-card glass neon-border"><h3>Automation & Integrations</h3><div class="badges">
+          <span class="badge">Spoon (Pentaho)</span><span class="badge">REST</span><span class="badge">Web Services</span><span class="badge">SCCM</span>
+          <span class="badge">Intune</span><span class="badge">Defender</span><span class="badge">ServiceNow</span>
+        </div></div>
+        <div class="skill-card glass neon-border"><h3>Engineering</h3><div class="badges">
+          <span class="badge">UNIX / Linux</span><span class="badge">PL/SQL</span><span class="badge">Complex SQL</span><span class="badge">SAP BO / CMC</span>
+        </div></div>
+      </div>
+    </section>
+
+    <section id="signature" class="section">
+      <div class="section__head"><h2 class="orbit">Signature Builds</h2><p class="muted">A few high-impact areas I repeatedly deliver in enterprise environments.</p></div>
+      <div class="projects">
+        <article class="project glass neon-border"><div class="project__top"><div class="project__badge">CMDB</div><h3>CMDB Data Quality & Reconciliation</h3></div>
+          <p class="muted">Class/attribute modeling, normalization & reconciliation rules, redundancy elimination, and governance to keep CI data clean and dependable.</p>
+          <div class="project__tags"><span>Datasets</span><span>Normalization</span><span>Recon rules</span><span>Service dependencies</span></div>
+        </article>
+        <article class="project glass neon-border"><div class="project__top"><div class="project__badge">Discovery</div><h3>Discovery Modeling & Relationship Accuracy</h3></div>
+          <p class="muted">Discovery pattern refinement, TPL modeling, classification improvements, and relationship mapping for accurate service and infrastructure views.</p>
+          <div class="project__tags"><span>TPL</span><span>Patterns</span><span>CI relationships</span><span>Service modeling</span></div>
+        </article>
+        <article class="project glass neon-border"><div class="project__top"><div class="project__badge">Automation</div><h3>Integrations & Automation at Scale</h3></div>
+          <p class="muted">Spoon (Pentaho) REST jobs + IS workflows integrating enterprise sources into CMDB with automation and control.</p>
+          <div class="project__tags"><span>Spoon</span><span>REST</span><span>IS</span><span>Automation</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <div class="section__head"><h2 class="orbit">Experience</h2><p class="muted">Timeline across enterprise clients and international assignments.</p></div>
+      <div class="timeline">
+        <div class="t-item glass neon-border"><div class="t-date">Nov 2023 — Present</div><div class="t-title">Balfour Beatty — Remedy CMDB / Discovery / Helix SME</div><div class="t-sub">Pune, India</div>
+          <ul class="bullets"><li>Led discussions with process owners/managers to translate requirements into scalable solutions.</li><li>CMDB & Discovery SME: data modeling, service dependencies, vulnerability mapping, compliance elements.</li><li>Built integrations using Spoon/REST and IS workflows.</li><li>Created and optimized DWP services aligned with ITIL.</li></ul>
+        </div>
+        <div class="t-item glass neon-border"><div class="t-date">Mar 2017 — Oct 2023</div><div class="t-title">Vattenfall — BMC/CMDB Technical SME</div><div class="t-sub">Germany (2017–2020), Sweden (2020–2023)</div>
+          <ul class="bullets"><li>CMDB modeling and reconciliation improvements to eliminate redundancy and raise data quality.</li><li>Technical SME for Helix upgrade on containers; supported upgrades including 18.08.</li><li>Created Spoon AI jobs to integrate external CIs; supported Discovery TPL modeling.</li><li>SAP BO reporting and BAO admin support.</li></ul>
+        </div>
+        <div class="t-item glass neon-border"><div class="t-date">Jun 2013 — Feb 2017</div><div class="t-title">Ericsson — BMC Developer / Upgrade SME</div><div class="t-sub">India & Sweden</div>
+          <ul class="bullets"><li>Upgrade SME for Remedy 9.1.02 and Smart IT upgrades; analyzed Smart IT modules in multi‑tenant OOB setups.</li><li>Developed web services for integrations; AIF/SRM creations.</li><li>Environment sync/DB refresh and workflow migration using Developer Studio tools.</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="certs" class="section">
+      <div class="section__head"><h2 class="orbit">Certifications</h2><p class="muted">Proof points that back delivery excellence.</p></div>
+      <div class="certs">
+        <div class="cert glass neon-border"><h3>BMC Remedy AR</h3><p class="muted">Dec 2013</p></div>
+        <div class="cert glass neon-border"><h3>ADDM</h3><p class="muted">Jun 2015</p></div>
+        <div class="cert glass neon-border"><h3>BMC Admin</h3><p class="muted">Nov 2016</p></div>
+        <div class="cert glass neon-border"><h3>SQL Intermediate</h3><p class="muted">Aug 2018</p></div>
+        <div class="cert glass neon-border"><h3>ITIL</h3><p class="muted">Jun 2020</p></div>
+        <div class="cert glass neon-border"><h3>BMC Discovery 20.x</h3><p class="muted">Sep 2021</p></div>
+        <div class="cert glass neon-border"><h3>IS & Dashboards</h3><p class="muted">Mar 2022</p></div>
+        <div class="cert glass neon-border"><h3>Transcend</h3><p class="muted">Sep 2024</p></div>
+      </div>
+      <div class="glass pad neon-border" style="margin-top:14px;"><h3>Languages</h3><p class="muted">English (Fluent) • Swedish (Basic)</p></div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="section__head"><h2 class="orbit">Contact</h2><p class="muted">Let’s talk about Helix, CMDB quality, Discovery modeling, and automation.</p></div>
+      <div class="contact grid-2">
+        <div class="glass pad neon-border"><h3>Reach me</h3>
+          <div class="contact__rows">
+            <a class="contact__row" href="mailto:anishtiwari374@gmail.com"><span class="icon">✉️</span><span>Email</span><span class="right">anishtiwari374@gmail.com</span></a>
+            <a class="contact__row" href="tel:+917654081256"><span class="icon">📞</span><span>Phone</span><span class="right">+91 7654081256</span></a>
+            <div class="contact__row"><span class="icon">📍</span><span>Location</span><span class="right">Pune, India</span></div>
+          </div>
+          <div class="contact__cta">
+            <a class="btn btn--primary" href="mailto:anishtiwari374@gmail.com?subject=Portfolio%20Inquiry%20—%20Anish%20Tiwari">Email Me</a>
+            <button class="btn btn--ghost" id="copyEmail2" type="button">Copy Email</button>
+          </div>
+        </div>
+        <div class="glass pad neon-border"><h3>Quick highlights</h3>
+          <ul class="bullets"><li>CMDB SME: modeling, reconciliation tuning, redundancy elimination, relationship accuracy.</li><li>Helix/Remedy upgrades and OOB customization alignment; container upgrade exposure.</li><li>Integrations with enterprise tools via Spoon/REST and IS workflows.</li><li>DWP catalog & service creation to standardize end‑user experience.</li></ul>
+          <div class="note"><strong>Next:</strong> add a downloadable PDF resume + a Projects gallery with screenshots.</div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer"><div class="footer__inner"><span>© <span id="year"></span> Anish Tiwari</span><span class="muted">Neon‑clean • Flashy • Personal Brand</span></div></footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
